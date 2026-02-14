@@ -1,0 +1,17 @@
+{
+  "name": "fb-scraper-bot-production",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "puppeteer": "^23.5.2"
+  }
+}
